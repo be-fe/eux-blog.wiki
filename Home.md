@@ -1,1 +1,3 @@
-Welcome to the eux-blog wiki!
+## 快速导航
+
+如何发表一篇文章
